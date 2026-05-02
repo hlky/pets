@@ -1,0 +1,6 @@
+{
+  "id": "miku",
+  "displayName": "Miku",
+  "description": "A tiny teal twin-tailed virtual singer companion for Codex.",
+  "spritesheetPath": "spritesheet.webp"
+}
